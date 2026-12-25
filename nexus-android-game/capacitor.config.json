@@ -1,0 +1,7 @@
+{
+  "appId": "ao.projectonexus.game",
+  "appName": "PROJECTO NEXUS",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
