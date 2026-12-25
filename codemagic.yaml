@@ -26,6 +26,4 @@ workflows:
     artifacts:
       - android/app/build/outputs/apk/debug/*.apk
       - android/app/build/outputs/mapping/**/mapping.txt
-    publishing:
-      email:
-        recipients: []
+    
